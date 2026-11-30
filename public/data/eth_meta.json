@@ -1,13 +1,13 @@
 {
-  "snapshot_date": "2026-11-23T17:28:27.916Z",
+  "snapshot_date": "2026-11-30T18:26:07.695Z",
   "source": "Google BigQuery crypto_ethereum.balances (>= 1 ETH)",
   "query": "eth_balance >= 1000000000000000000 (>= 1 ETH)",
-  "address_count": 1485080,
-  "bloom_m_bits": 42703736,
+  "address_count": 1487969,
+  "bloom_m_bits": 42786816,
   "bloom_k_hashes": 20,
   "fp_rate": 0.000001,
-  "file_size_bytes": 5337983,
-  "total_eth_approx": 168974782,
-  "eth_usd_approx": 1755.39,
-  "price_snapshot_date": "2026-11-23"
+  "file_size_bytes": 5348368,
+  "total_eth_approx": 169361478,
+  "eth_usd_approx": 1635.78,
+  "price_snapshot_date": "2026-11-30"
 }
